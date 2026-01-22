@@ -1,0 +1,20 @@
+.headingTit {
+  width: 100%;
+  line-height: 5rem;
+  font-size: 3rem;
+  text-align: center;
+  font-family: "Josefin Sans", sans-serif;
+  animation: goAnywhere 15s ease-in-out  infinite backwards;
+  transform: translateX(0);
+}
+
+@keyframes goAnywhere {
+  0% {
+    transform: translateX(-100%);
+    transition: 0.5s all ease-in;
+  }
+  100% {
+    transform: translateX(100%);
+    transition: 0.5s all ease-in;
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card</title>
+    <link rel="stylesheet" href="./dist/css/main.css" />
+    <script type="module" src="dist/scripts/index.js"></script>
+  </head>
+
+  <body>
+      <h1 class="headingTit">Shopping Cart</h1>
+    <template id="cards_container">
+      <div id="wrapper"></div>
+    </template>
+
+    <template id="card_temp">
+      <div class="cardItem">
+        <div class="image_container">
+          <img src="" alt="card-image" aria-details="card-image" />
+        </div>
+
+        <div class="title_container">
+          <h4 class="card_id">Card id</h4>
+          <h2 class="card_title">Card Title</h2>
+          <h2 class="card_price">Price</h2>
+
+          <div class="card_desc">
+            <p class="card_category">Card category</p>
+          </div>
+        </div>
+
+        <div class="controllers">
+          <button class="add_item">+</button>
+          <span class="quantity">Quantity</span>
+          <button class="clear_item">-</button>
+        </div>
+      </div>
+    </template>
+
+    <div id="app"></div>
+  </body>
+</html>
